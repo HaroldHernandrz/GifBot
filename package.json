@@ -1,0 +1,19 @@
+{
+  "name": "gifbot",
+  "version": "1.0.0",
+  "description": "Discord bot that turns image attachments into animated GIFs and MP4 videos.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "register": "node src/register-commands.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7",
+    "ffmpeg-static": "^5.2.0"
+  }
+}
